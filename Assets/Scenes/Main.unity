@@ -131,7 +131,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 63214067}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: BoundaryRocks
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -193,6 +193,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 63214067}
     m_Modifications:
+    - target: {fileID: 1720447733686587703, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 3288752977887824315, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.4323541
@@ -249,6 +253,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: RockTall_01
       objectReference: {fileID: 0}
+    - target: {fileID: 3891404201850650754, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -268,7 +276,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 287406883}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Environment
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -304,6 +312,14 @@ PrefabInstance:
     - target: {fileID: 4181270587852869675, guid: 5512fd3beaa076c41a359243ffc098ab, type: 3}
       propertyPath: m_Name
       value: RockFlat_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 4181270587852869675, guid: 5512fd3beaa076c41a359243ffc098ab, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 5368205297157201962, guid: 5512fd3beaa076c41a359243ffc098ab, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 7693572410241330362, guid: 5512fd3beaa076c41a359243ffc098ab, type: 3}
       propertyPath: m_LocalScale.x
@@ -375,9 +391,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 63214067}
     m_Modifications:
+    - target: {fileID: 927598695321485933, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 1754277784545377945, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
       propertyPath: m_Name
       value: RockTall_02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1754277784545377945, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 3568458415964296211, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
       propertyPath: m_LocalScale.x
@@ -573,9 +597,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 63214067}
     m_Modifications:
+    - target: {fileID: 927598695321485933, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 1754277784545377945, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
       propertyPath: m_Name
       value: RockTall_02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1754277784545377945, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 3568458415964296211, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
       propertyPath: m_LocalScale.x
@@ -650,6 +682,14 @@ PrefabInstance:
     - target: {fileID: 4181270587852869675, guid: 5512fd3beaa076c41a359243ffc098ab, type: 3}
       propertyPath: m_Name
       value: RockFlat_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 4181270587852869675, guid: 5512fd3beaa076c41a359243ffc098ab, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 5368205297157201962, guid: 5512fd3beaa076c41a359243ffc098ab, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 7693572410241330362, guid: 5512fd3beaa076c41a359243ffc098ab, type: 3}
       propertyPath: m_LocalScale.x
@@ -849,6 +889,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 63214067}
     m_Modifications:
+    - target: {fileID: 1720447733686587703, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 3288752977887824315, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.47709033
@@ -905,6 +949,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: RockTall_01
       objectReference: {fileID: 0}
+    - target: {fileID: 3891404201850650754, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -923,6 +971,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 63214067}
     m_Modifications:
+    - target: {fileID: 3890023819118025482, guid: 6bd62fc9df7159c4189a63ee5ee7c086, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 4253615671653558138, guid: 6bd62fc9df7159c4189a63ee5ee7c086, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.39279133
@@ -979,6 +1031,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: RockTall_03
       objectReference: {fileID: 0}
+    - target: {fileID: 8511101020596106412, guid: 6bd62fc9df7159c4189a63ee5ee7c086, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1029,6 +1085,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 63214067}
     m_Modifications:
+    - target: {fileID: 3890023819118025482, guid: 6bd62fc9df7159c4189a63ee5ee7c086, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 4253615671653558138, guid: 6bd62fc9df7159c4189a63ee5ee7c086, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40029413
@@ -1084,6 +1144,10 @@ PrefabInstance:
     - target: {fileID: 8511101020596106412, guid: 6bd62fc9df7159c4189a63ee5ee7c086, type: 3}
       propertyPath: m_Name
       value: RockTall_03
+      objectReference: {fileID: 0}
+    - target: {fileID: 8511101020596106412, guid: 6bd62fc9df7159c4189a63ee5ee7c086, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1228,7 +1292,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 690876527}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Details
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1266,9 +1330,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 63214067}
     m_Modifications:
+    - target: {fileID: 927598695321485933, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 1754277784545377945, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
       propertyPath: m_Name
       value: RockTall_02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1754277784545377945, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 3568458415964296211, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
       propertyPath: m_LocalScale.x
@@ -1344,6 +1416,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: RockFlat_02
       objectReference: {fileID: 0}
+    - target: {fileID: 1280941344518058292, guid: ea84f764f4a266441b0a2afc55d19672, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 4021427614630603079, guid: ea84f764f4a266441b0a2afc55d19672, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 4347278945669188731, guid: ea84f764f4a266441b0a2afc55d19672, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.4803324
@@ -1414,9 +1494,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 63214067}
     m_Modifications:
+    - target: {fileID: 927598695321485933, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 1754277784545377945, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
       propertyPath: m_Name
       value: RockTall_02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1754277784545377945, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 3568458415964296211, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
       propertyPath: m_LocalScale.x
@@ -1492,6 +1580,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cactus_01
       objectReference: {fileID: 0}
+    - target: {fileID: 5265573227256900202, guid: e43c4ba9ea482324bba087f615ab1d48, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 5975999661958103818, guid: e43c4ba9ea482324bba087f615ab1d48, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 7149192036711275033, guid: e43c4ba9ea482324bba087f615ab1d48, type: 3}
       propertyPath: m_LocalPosition.x
       value: -7.503234
@@ -1554,6 +1650,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: RockSmall_01
       objectReference: {fileID: 0}
+    - target: {fileID: 1027294223893374954, guid: 713ebfdd0dcd0554ba97f8a6cea56534, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 6539030526205519828, guid: 713ebfdd0dcd0554ba97f8a6cea56534, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 8295858146237805726, guid: 713ebfdd0dcd0554ba97f8a6cea56534, type: 3}
       propertyPath: m_LocalPosition.x
       value: -4.5979853
@@ -1615,6 +1719,14 @@ PrefabInstance:
     - target: {fileID: 4181270587852869675, guid: 5512fd3beaa076c41a359243ffc098ab, type: 3}
       propertyPath: m_Name
       value: RockFlat_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 4181270587852869675, guid: 5512fd3beaa076c41a359243ffc098ab, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 5368205297157201962, guid: 5512fd3beaa076c41a359243ffc098ab, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 7693572410241330362, guid: 5512fd3beaa076c41a359243ffc098ab, type: 3}
       propertyPath: m_LocalScale.x
@@ -1690,6 +1802,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: RockFlat_02
       objectReference: {fileID: 0}
+    - target: {fileID: 1280941344518058292, guid: ea84f764f4a266441b0a2afc55d19672, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 4021427614630603079, guid: ea84f764f4a266441b0a2afc55d19672, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 4347278945669188731, guid: ea84f764f4a266441b0a2afc55d19672, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.44637248
@@ -1760,6 +1880,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 63214067}
     m_Modifications:
+    - target: {fileID: 3890023819118025482, guid: 6bd62fc9df7159c4189a63ee5ee7c086, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 4253615671653558138, guid: 6bd62fc9df7159c4189a63ee5ee7c086, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.4670166
@@ -1816,6 +1940,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: RockTall_03
       objectReference: {fileID: 0}
+    - target: {fileID: 8511101020596106412, guid: 6bd62fc9df7159c4189a63ee5ee7c086, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1834,9 +1962,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 63214067}
     m_Modifications:
+    - target: {fileID: 927598695321485933, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 1754277784545377945, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
       propertyPath: m_Name
       value: RockTall_02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1754277784545377945, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 3568458415964296211, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
       propertyPath: m_LocalScale.x
@@ -1912,6 +2048,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: RockSmall_01
       objectReference: {fileID: 0}
+    - target: {fileID: 1027294223893374954, guid: 713ebfdd0dcd0554ba97f8a6cea56534, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 6539030526205519828, guid: 713ebfdd0dcd0554ba97f8a6cea56534, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 8295858146237805726, guid: 713ebfdd0dcd0554ba97f8a6cea56534, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.0543194
@@ -1970,6 +2114,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 63214067}
     m_Modifications:
+    - target: {fileID: 1720447733686587703, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 3288752977887824315, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.342644
@@ -2025,6 +2173,10 @@ PrefabInstance:
     - target: {fileID: 3891404201850650754, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
       propertyPath: m_Name
       value: RockTall_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 3891404201850650754, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2122,6 +2274,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: RockSmall_01
       objectReference: {fileID: 0}
+    - target: {fileID: 1027294223893374954, guid: 713ebfdd0dcd0554ba97f8a6cea56534, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 6539030526205519828, guid: 713ebfdd0dcd0554ba97f8a6cea56534, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 8295858146237805726, guid: 713ebfdd0dcd0554ba97f8a6cea56534, type: 3}
       propertyPath: m_LocalPosition.x
       value: -8.556855
@@ -2180,6 +2340,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 63214067}
     m_Modifications:
+    - target: {fileID: 1720447733686587703, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 3288752977887824315, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.4540801
@@ -2236,6 +2400,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: RockTall_01
       objectReference: {fileID: 0}
+    - target: {fileID: 3891404201850650754, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2254,6 +2422,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 63214067}
     m_Modifications:
+    - target: {fileID: 1720447733686587703, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 3288752977887824315, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.35643026
@@ -2310,6 +2482,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: RockTall_01
       objectReference: {fileID: 0}
+    - target: {fileID: 3891404201850650754, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2331,6 +2507,14 @@ PrefabInstance:
     - target: {fileID: 1280941344518058292, guid: ea84f764f4a266441b0a2afc55d19672, type: 3}
       propertyPath: m_Name
       value: RockFlat_02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1280941344518058292, guid: ea84f764f4a266441b0a2afc55d19672, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 4021427614630603079, guid: ea84f764f4a266441b0a2afc55d19672, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 4347278945669188731, guid: ea84f764f4a266441b0a2afc55d19672, type: 3}
       propertyPath: m_LocalScale.x
@@ -2406,6 +2590,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: RockFlat_01
       objectReference: {fileID: 0}
+    - target: {fileID: 4181270587852869675, guid: 5512fd3beaa076c41a359243ffc098ab, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 5368205297157201962, guid: 5512fd3beaa076c41a359243ffc098ab, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 7693572410241330362, guid: 5512fd3beaa076c41a359243ffc098ab, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.60564196
@@ -2480,6 +2672,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: RockFlat_02
       objectReference: {fileID: 0}
+    - target: {fileID: 1280941344518058292, guid: ea84f764f4a266441b0a2afc55d19672, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 4021427614630603079, guid: ea84f764f4a266441b0a2afc55d19672, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 4347278945669188731, guid: ea84f764f4a266441b0a2afc55d19672, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.45139563
@@ -2553,6 +2753,14 @@ PrefabInstance:
     - target: {fileID: 5265573227256900202, guid: e43c4ba9ea482324bba087f615ab1d48, type: 3}
       propertyPath: m_Name
       value: Cactus_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 5265573227256900202, guid: e43c4ba9ea482324bba087f615ab1d48, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 5975999661958103818, guid: e43c4ba9ea482324bba087f615ab1d48, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 7149192036711275033, guid: e43c4ba9ea482324bba087f615ab1d48, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2644,6 +2852,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 63214067}
     m_Modifications:
+    - target: {fileID: 3890023819118025482, guid: 6bd62fc9df7159c4189a63ee5ee7c086, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 4253615671653558138, guid: 6bd62fc9df7159c4189a63ee5ee7c086, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.47128937
@@ -2700,6 +2912,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: RockTall_03
       objectReference: {fileID: 0}
+    - target: {fileID: 8511101020596106412, guid: 6bd62fc9df7159c4189a63ee5ee7c086, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2721,6 +2937,14 @@ PrefabInstance:
     - target: {fileID: 4181270587852869675, guid: 5512fd3beaa076c41a359243ffc098ab, type: 3}
       propertyPath: m_Name
       value: RockFlat_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 4181270587852869675, guid: 5512fd3beaa076c41a359243ffc098ab, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 5368205297157201962, guid: 5512fd3beaa076c41a359243ffc098ab, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 7693572410241330362, guid: 5512fd3beaa076c41a359243ffc098ab, type: 3}
       propertyPath: m_LocalScale.x
@@ -2792,6 +3016,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 63214067}
     m_Modifications:
+    - target: {fileID: 3890023819118025482, guid: 6bd62fc9df7159c4189a63ee5ee7c086, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 4253615671653558138, guid: 6bd62fc9df7159c4189a63ee5ee7c086, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.3423521
@@ -2848,6 +3076,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: RockTall_03
       objectReference: {fileID: 0}
+    - target: {fileID: 8511101020596106412, guid: 6bd62fc9df7159c4189a63ee5ee7c086, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2869,6 +3101,14 @@ PrefabInstance:
     - target: {fileID: 1280941344518058292, guid: ea84f764f4a266441b0a2afc55d19672, type: 3}
       propertyPath: m_Name
       value: RockFlat_02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1280941344518058292, guid: ea84f764f4a266441b0a2afc55d19672, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 4021427614630603079, guid: ea84f764f4a266441b0a2afc55d19672, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 4347278945669188731, guid: ea84f764f4a266441b0a2afc55d19672, type: 3}
       propertyPath: m_LocalScale.x
@@ -2940,9 +3180,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 63214067}
     m_Modifications:
+    - target: {fileID: 927598695321485933, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 1754277784545377945, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
       propertyPath: m_Name
       value: RockTall_02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1754277784545377945, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 3568458415964296211, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
       propertyPath: m_LocalScale.x
@@ -3014,6 +3262,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 63214067}
     m_Modifications:
+    - target: {fileID: 1720447733686587703, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 3288752977887824315, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.40728456
@@ -3070,6 +3322,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: RockTall_01
       objectReference: {fileID: 0}
+    - target: {fileID: 3891404201850650754, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3092,6 +3348,10 @@ PrefabInstance:
       propertyPath: _cameraViewer
       value: 
       objectReference: {fileID: 1730179481}
+    - target: {fileID: 876743440286006289, guid: 4b8f18077b1bdff4e977c50a6bf0be7b, type: 3}
+      propertyPath: _speed
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 3284468727515676658, guid: 4b8f18077b1bdff4e977c50a6bf0be7b, type: 3}
       propertyPath: m_LocalPosition.x
       value: -4
@@ -3159,6 +3419,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 63214067}
     m_Modifications:
+    - target: {fileID: 3890023819118025482, guid: 6bd62fc9df7159c4189a63ee5ee7c086, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 4253615671653558138, guid: 6bd62fc9df7159c4189a63ee5ee7c086, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.36954567
@@ -3215,6 +3479,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: RockTall_03
       objectReference: {fileID: 0}
+    - target: {fileID: 8511101020596106412, guid: 6bd62fc9df7159c4189a63ee5ee7c086, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3233,9 +3501,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 63214067}
     m_Modifications:
+    - target: {fileID: 927598695321485933, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 1754277784545377945, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
       propertyPath: m_Name
       value: RockTall_02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1754277784545377945, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 3568458415964296211, guid: bf22d6d8c9b3fd64f9657155cbfdd68a, type: 3}
       propertyPath: m_LocalScale.x
@@ -3346,6 +3622,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cactus_01
       objectReference: {fileID: 0}
+    - target: {fileID: 5265573227256900202, guid: e43c4ba9ea482324bba087f615ab1d48, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 5975999661958103818, guid: e43c4ba9ea482324bba087f615ab1d48, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 7149192036711275033, guid: e43c4ba9ea482324bba087f615ab1d48, type: 3}
       propertyPath: m_LocalPosition.x
       value: 8.7
@@ -3407,6 +3691,14 @@ PrefabInstance:
     - target: {fileID: 1280941344518058292, guid: ea84f764f4a266441b0a2afc55d19672, type: 3}
       propertyPath: m_Name
       value: RockFlat_02
+      objectReference: {fileID: 0}
+    - target: {fileID: 1280941344518058292, guid: ea84f764f4a266441b0a2afc55d19672, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 4021427614630603079, guid: ea84f764f4a266441b0a2afc55d19672, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 4347278945669188731, guid: ea84f764f4a266441b0a2afc55d19672, type: 3}
       propertyPath: m_LocalScale.x
@@ -3481,6 +3773,14 @@ PrefabInstance:
     - target: {fileID: 1027294223893374954, guid: 713ebfdd0dcd0554ba97f8a6cea56534, type: 3}
       propertyPath: m_Name
       value: RockSmall_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 1027294223893374954, guid: 713ebfdd0dcd0554ba97f8a6cea56534, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 6539030526205519828, guid: 713ebfdd0dcd0554ba97f8a6cea56534, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 8295858146237805726, guid: 713ebfdd0dcd0554ba97f8a6cea56534, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3641,11 +3941,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _target: {fileID: 1374411626}
   _camera: {fileID: 1791940209}
-  _distance: 8
+  _distance: 5
   _sensitivity: 0.15
-  _initialPitch: 20
+  _initialPitch: 10
   _minPitch: -20
-  _maxPitch: 65
+  _maxPitch: 60
+  _obstacleMask:
+    serializedVersion: 2
+    m_Bits: 256
+  _collisionRadius: 0.2
+  _collisionPadding: 0.05
 --- !u!1 &1791940206
 GameObject:
   m_ObjectHideFlags: 0
@@ -3749,6 +4054,14 @@ PrefabInstance:
     - target: {fileID: 1027294223893374954, guid: 713ebfdd0dcd0554ba97f8a6cea56534, type: 3}
       propertyPath: m_Name
       value: RockSmall_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 1027294223893374954, guid: 713ebfdd0dcd0554ba97f8a6cea56534, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 6539030526205519828, guid: 713ebfdd0dcd0554ba97f8a6cea56534, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 8295858146237805726, guid: 713ebfdd0dcd0554ba97f8a6cea56534, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3870,6 +4183,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 63214067}
     m_Modifications:
+    - target: {fileID: 1720447733686587703, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 3288752977887824315, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.43498507
@@ -3926,6 +4243,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: RockTall_01
       objectReference: {fileID: 0}
+    - target: {fileID: 3891404201850650754, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3944,6 +4265,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 63214067}
     m_Modifications:
+    - target: {fileID: 1720447733686587703, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 3288752977887824315, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.3584191
@@ -3999,6 +4324,10 @@ PrefabInstance:
     - target: {fileID: 3891404201850650754, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
       propertyPath: m_Name
       value: RockTall_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 3891404201850650754, guid: 4030ea52519ff97439f30d796d8cfe27, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4069,6 +4398,14 @@ PrefabInstance:
     - target: {fileID: 3107030169840280216, guid: 4b98e81dba28b0a4f8f740ac3d79749c, type: 3}
       propertyPath: m_Name
       value: Ground
+      objectReference: {fileID: 0}
+    - target: {fileID: 3107030169840280216, guid: 4b98e81dba28b0a4f8f740ac3d79749c, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 4800401869354699384, guid: 4b98e81dba28b0a4f8f740ac3d79749c, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
