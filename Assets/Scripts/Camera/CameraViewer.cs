@@ -4,7 +4,8 @@ public class CameraViewer : MonoBehaviour
 {
     [SerializeField] private Transform _target;
     [SerializeField] private Transform _camera;
-    [SerializeField] private float _distance = 8f;
+    [SerializeField] private float _distance = 5f;
+    [SerializeField, Min(0f)] private float _horizontalOffset = 1f;
     [SerializeField] private float _sensitivity = 0.15f;
     [SerializeField] private float _initialPitch = 20f;
     [SerializeField] private float _minPitch = -20f;
@@ -17,22 +18,22 @@ public class CameraViewer : MonoBehaviour
     private float _pitch;
 
     public Quaternion HorizontalRotation => Quaternion.Euler(0f, _yaw, 0f);
+    public Quaternion Rotation => _camera.rotation;
 
     private void Awake()
     {
         _yaw = _target.eulerAngles.y;
         _pitch = Mathf.Clamp(_initialPitch, _minPitch, _maxPitch);
-
-        _camera.localPosition = Vector3.back * _distance;
         _camera.localRotation = Quaternion.identity;
 
-        transform.position = _target.position;
         ApplyRotation();
+        transform.position = GetPivotPosition();
+        UpdateCameraDistance();
     }
 
     private void LateUpdate()
     {
-        transform.position = _target.position;
+        transform.position = GetPivotPosition();
         UpdateCameraDistance();
     }
 
@@ -50,6 +51,25 @@ public class CameraViewer : MonoBehaviour
         transform.rotation = Quaternion.Euler(_pitch, _yaw, 0f);
     }
 
+    private Vector3 GetPivotPosition()
+    {
+        float offset = _horizontalOffset;
+
+        if (offset > 0f && Physics.SphereCast(
+            _target.position,
+            _collisionRadius,
+            transform.right,
+            out RaycastHit hit,
+            offset,
+            _obstacleMask,
+            QueryTriggerInteraction.Ignore))
+        {
+            offset = Mathf.Max(0f, hit.distance - _collisionPadding);
+        }
+
+        return _target.position + transform.right * offset;
+    }
+
     private void UpdateCameraDistance()
     {
         float localDistance = _distance;
@@ -63,8 +83,7 @@ public class CameraViewer : MonoBehaviour
             _obstacleMask,
             QueryTriggerInteraction.Ignore))
         {
-            localDistance = Mathf.Max(
-                0f, hit.distance - _collisionPadding);
+            localDistance = Mathf.Max(0f, hit.distance - _collisionPadding);
         }
 
         _camera.localPosition = Vector3.back * localDistance;

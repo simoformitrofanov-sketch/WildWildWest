@@ -6,6 +6,7 @@ public class InputReader : MonoBehaviour
 
     public Vector2 Move => _controls.Gameplay.Move.ReadValue<Vector2>();
     public Vector2 Look => _controls.Gameplay.Look.ReadValue<Vector2>();
+    public bool FirePressed => _controls.Gameplay.Fire.WasPressedThisFrame();
 
     private void Awake()
     {
