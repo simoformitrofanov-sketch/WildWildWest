@@ -1633,6 +1633,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _cameraViewer: {fileID: 0}
+  _weapon: {fileID: 5770170781542193972}
 --- !u!114 &3374581355082221564
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2019,3 +2020,14 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2704608110528213338, guid: 179241dfa7604304b8f855d50c35d316, type: 3}
   m_PrefabInstance: {fileID: 7114780715727660983}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &5770170781542193972 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3652142892771064963, guid: 179241dfa7604304b8f855d50c35d316, type: 3}
+  m_PrefabInstance: {fileID: 7114780715727660983}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eeac7d3e548e2134aa672ac2858999e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

@@ -3959,7 +3959,7 @@ MonoBehaviour:
   _camera: {fileID: 1791940209}
   _distance: 8
   _horizontalOffset: 0.5
-  _sensitivity: 0.15
+  _sensitivity: 0.1
   _initialPitch: 10
   _minPitch: -20
   _maxPitch: 60

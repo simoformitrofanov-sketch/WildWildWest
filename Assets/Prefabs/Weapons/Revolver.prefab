@@ -92,6 +92,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7282413953175058280}
+  - component: {fileID: 3652142892771064963}
+  - component: {fileID: 1198250942185726665}
+  - component: {fileID: 3184049740541791174}
   m_Layer: 0
   m_Name: Revolver
   m_TagString: Untagged
@@ -116,6 +119,132 @@ Transform:
   - {fileID: 2704608110528213338}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3652142892771064963
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2967026948458104955}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eeac7d3e548e2134aa672ac2858999e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _range: 100
+  _hitMask:
+    serializedVersion: 2
+    m_Bits: 256
+--- !u!114 &1198250942185726665
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2967026948458104955}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f9b833e61d8fa944ba55dc06871cd75, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _muzzleEffect: {fileID: 342490942370202098}
+  _shotSound: {fileID: 8300000, guid: eed61c3ce6bdf304c935586e71c9a8f2, type: 3}
+--- !u!82 &3184049740541791174
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2967026948458104955}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 0.3
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &3065819174498646470
 GameObject:
   m_ObjectHideFlags: 0
@@ -144,7 +273,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 0.06417914, z: 0.2763689}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1574639639436303427}
   m_Father: {fileID: 7282413953175058280}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &6647467832620064677
@@ -399,3 +529,70 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1001 &2401736254454218825
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2704608110528213338}
+    m_Modifications:
+    - target: {fileID: 3556282207101016886, guid: 4a1ec4141c2bd0e49a6279318ecf35e8, type: 3}
+      propertyPath: m_Name
+      value: GunSmoke
+      objectReference: {fileID: 0}
+    - target: {fileID: 3787122729811074058, guid: 4a1ec4141c2bd0e49a6279318ecf35e8, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3787122729811074058, guid: 4a1ec4141c2bd0e49a6279318ecf35e8, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3787122729811074058, guid: 4a1ec4141c2bd0e49a6279318ecf35e8, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3787122729811074058, guid: 4a1ec4141c2bd0e49a6279318ecf35e8, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3787122729811074058, guid: 4a1ec4141c2bd0e49a6279318ecf35e8, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3787122729811074058, guid: 4a1ec4141c2bd0e49a6279318ecf35e8, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3787122729811074058, guid: 4a1ec4141c2bd0e49a6279318ecf35e8, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3787122729811074058, guid: 4a1ec4141c2bd0e49a6279318ecf35e8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3787122729811074058, guid: 4a1ec4141c2bd0e49a6279318ecf35e8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3787122729811074058, guid: 4a1ec4141c2bd0e49a6279318ecf35e8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 4a1ec4141c2bd0e49a6279318ecf35e8, type: 3}
+--- !u!198 &342490942370202098 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 2707907836585181627, guid: 4a1ec4141c2bd0e49a6279318ecf35e8, type: 3}
+  m_PrefabInstance: {fileID: 2401736254454218825}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1574639639436303427 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3787122729811074058, guid: 4a1ec4141c2bd0e49a6279318ecf35e8, type: 3}
+  m_PrefabInstance: {fileID: 2401736254454218825}
+  m_PrefabAsset: {fileID: 0}

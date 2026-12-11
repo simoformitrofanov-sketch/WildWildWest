@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 7f9b833e61d8fa944ba55dc06871cd75
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - _muzzleEffect: {instanceID: 0}
+  - _shotSound: {fileID: 8300000, guid: eed61c3ce6bdf304c935586e71c9a8f2, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

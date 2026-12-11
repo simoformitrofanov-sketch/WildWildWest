@@ -10,13 +10,15 @@ public sealed class PlayerArmAimer : MonoBehaviour
     private Transform _upperArm;
     private Transform _shoulder;
 
-    private void LateUpdate()
+    public void Aim(Vector3 target, bool isShooting)
     {
         CorrectShoulder();
 
         Quaternion cameraRotation = _cameraViewer.Rotation;
         AimArm(cameraRotation);
         StabilizeRevolver(cameraRotation);
+        Vector3 aimDirection = isShooting ? _muzzle.forward : cameraRotation * Vector3.forward;
+        AimAtTarget(target, aimDirection);
     }
 
     public void Initialize(CameraViewer cameraViewer)
@@ -48,5 +50,18 @@ public sealed class PlayerArmAimer : MonoBehaviour
         Quaternion muzzleRotation = Quaternion.LookRotation(muzzleDirection, cameraRotation * Vector3.up);
 
         _upperArm.rotation = muzzleRotation * Quaternion.Inverse(_muzzle.rotation) * _upperArm.rotation;
+    }
+
+    private void AimAtTarget(Vector3 target, Vector3 aimDirection)
+    {
+        Vector3 muzzleOffset = _muzzle.position - _upperArm.position;
+        Vector3 targetOffset = target - _upperArm.position;
+        float forwardOffset = Vector3.Dot(muzzleOffset, aimDirection);
+        float distance = Mathf.Sqrt(Mathf.Max(0f,targetOffset.sqrMagnitude - muzzleOffset.sqrMagnitude + forwardOffset * forwardOffset)) - forwardOffset;
+
+        Vector3 aimOffset = muzzleOffset + aimDirection * Mathf.Max(0f, distance);
+        Quaternion correction = Quaternion.FromToRotation(aimOffset, targetOffset);
+
+        _upperArm.rotation = correction * _upperArm.rotation;
     }
 }

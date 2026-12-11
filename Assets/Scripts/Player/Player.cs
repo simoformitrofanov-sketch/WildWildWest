@@ -7,10 +7,12 @@ using UnityEngine;
 public class Player : MonoBehaviour
 {
     [SerializeField] private CameraViewer _cameraViewer;
+    [SerializeField] private Weapon _weapon;
 
     private InputReader _inputReader;
     private PlayerMover _mover;
     private PlayerArmAimer _armAimer;
+    private bool _isShootRequested;
 
     public event Action<Vector2> MovementUpdated;
     public event Action ShootRequested;
@@ -48,9 +50,21 @@ public class Player : MonoBehaviour
 
         MovementUpdated?.Invoke(input);
 
-        if (_inputReader.FirePressed)
+        _isShootRequested = _inputReader.FirePressed && _weapon.enabled;
+    }
+
+    private void LateUpdate()
+    {
+        _cameraViewer.Follow();
+
+        Vector3 aimPoint = _weapon.GetAimPoint(_cameraViewer.AimRay);
+        _armAimer.Aim(aimPoint, _isShootRequested);
+
+        if (_isShootRequested)
         {
+            _weapon.Shoot(aimPoint);
             ShootRequested?.Invoke();
+            _isShootRequested = false;
         }
     }
 

@@ -19,6 +19,7 @@ public class CameraViewer : MonoBehaviour
 
     public Quaternion HorizontalRotation => Quaternion.Euler(0f, _yaw, 0f);
     public Quaternion Rotation => _camera.rotation;
+    public Ray AimRay => new Ray(_camera.position, _camera.forward);
 
     private void Awake()
     {
@@ -27,11 +28,10 @@ public class CameraViewer : MonoBehaviour
         _camera.localRotation = Quaternion.identity;
 
         ApplyRotation();
-        transform.position = GetPivotPosition();
-        UpdateCameraDistance();
+        Follow();
     }
 
-    private void LateUpdate()
+    public void Follow()
     {
         transform.position = GetPivotPosition();
         UpdateCameraDistance();
